@@ -1,0 +1,73 @@
+.navbar {
+  width: 100%;
+  background-color: #075b5e;
+  padding: 10px 30px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: "Cedarville Cursive", cursive;
+  position: relative;
+  z-index: 10;
+}
+
+/* Flex container for logo + title */
+.navbar-one {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.navbar-logo {
+  height: 85px; /* Bigger logo */
+  width: auto;
+  border-radius: 14px;
+  object-fit: contain;
+  flex-shrink: 0;
+  margin-top: -10px; /* lets it sit "outside" navbar */
+  margin-bottom: -10px; /* prevents navbar height increase */
+}
+
+.navbar h2 {
+  font-size: 28px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.navbar-socials {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-social-media-icon {
+  font-size: 28px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  color: white;
+}
+
+.nav-social-media-icon:hover:nth-child(1) {
+  color: #e1306c;
+}
+
+/* Facebook hover color */
+.nav-social-media-icon:hover:nth-child(2) {
+  color: #1877f2;
+}
+
+.logo-image {
+  height: 40px;
+}
+
+@media (max-width: 468px) {
+  .navbar h2 {
+    font-size: 18px;
+  }
+
+  .navbar-logo {
+    height: 65px; /* mobile-friendly logo */
+    margin-top: -6px;
+    margin-bottom: -6px;
+  }
+}
