@@ -54,7 +54,7 @@ const ContactSection = () => {
         </a>
       </div>
 
-      <p className="contact-text">+91 98380 23189</p>
+      <p className="contact-text">+91 7985 458673</p>
     </div>
   );
 };
