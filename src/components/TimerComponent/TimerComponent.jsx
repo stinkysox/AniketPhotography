@@ -40,8 +40,7 @@ export default function TimerComponent() {
   const isExpired = secondsLeft === 0;
 
   // Google Pay / UPI link for +917032066078
-  const upiLink =
-    "upi://pay?pa=kopelahevit5@oksbi&pn=Aniket%20Photography&cu=INR";
+  const upiLink = "upi://pay?pa=kopelahevit5@oksbi&pn=Hevit%20Kopela&cu=INR";
 
   return (
     <div className="timer-container">
@@ -70,7 +69,7 @@ export default function TimerComponent() {
             opacity: isExpired ? 0.5 : 1,
           }}
         >
-          अब भुगतान करें
+          Click to Pay
         </a>
       </div>
 

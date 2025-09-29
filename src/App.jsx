@@ -1,5 +1,6 @@
 import React from "react";
 import TimerComponent from "./components/TimerComponent/TimerComponent";
+import Navbar from "./components/Navbar/Navbar";
 // import { Routes, Route } from "react-router-dom";
 // import Home from "./pages/Home/Home";
 // import Formsection from "./components/FormSection/FormSection";
@@ -7,6 +8,7 @@ import TimerComponent from "./components/TimerComponent/TimerComponent";
 const App = () => {
   return (
     <>
+      <Navbar />
       <TimerComponent />
       {/*
       <Routes>
